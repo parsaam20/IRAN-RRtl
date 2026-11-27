@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRAN RRtl</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">ر</div>
+        <div>
+          <h1 class="brand-title">IRAN RRtl</h1>
+          <p class="brand-subtitle">راست‌چین‌سازی موضعی متن</p>
+        </div>
+      </div>
+      <button id="openOptionsBtn" class="icon-btn" title="تنظیمات پیشرفته" aria-label="تنظیمات پیشرفته">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.79 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main class="content">
+      <section class="card toggle-card">
+        <div class="toggle-info">
+          <div class="status-row">
+            <span id="statusDot" class="status-dot"></span>
+            <span id="statusText" class="status-text">غیرفعال</span>
+          </div>
+          <p id="siteHost" class="site-host">در حال بررسی صفحه...</p>
+        </div>
+
+        <label class="switch" aria-label="فعال‌سازی راست‌چین">
+          <input type="checkbox" id="rtlToggle" />
+          <span class="slider"></span>
+        </label>
+      </section>
+
+      <div id="restrictedNotice" class="notice hidden">
+        در صفحات سیستمی مرورگر امکان تغییر متن وجود ندارد.
+      </div>
+
+      <section class="card">
+        <div class="section-head">
+          <span class="section-title">انیمیشن تغییر وضعیت</span>
+        </div>
+        <div class="anim-grid" id="animOptions">
+          <button type="button" class="anim-chip" data-anim="slide">لغزش نرم</button>
+          <button type="button" class="anim-chip" data-anim="fade">محو شدن</button>
+          <button type="button" class="anim-chip" data-anim="blur">تارشدگی</button>
+          <button type="button" class="anim-chip" data-anim="scale">بزرگ‌نمایی</button>
+          <button type="button" class="anim-chip" data-anim="none">بدون انیمیشن</button>
+        </div>
+      </section>
+
+      <section class="card shortcut-card">
+        <div class="shortcut-info">
+          <span class="section-title">میانبر کیبورد</span>
+          <kbd id="shortcutBadge" class="kbd-badge">Alt + R</kbd>
+        </div>
+        <button type="button" id="changeShortcutBtn" class="text-link">تغییر میانبر</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

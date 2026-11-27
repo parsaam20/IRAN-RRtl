@@ -1,0 +1,94 @@
+/* IRAN RRtl - Local RTL Styles & Transition Animations */
+
+html.iran-rrtl-active [data-iran-rrtl-target="true"] {
+  direction: rtl !important;
+  text-align: right !important;
+  unicode-bidi: plaintext !important;
+}
+
+/* Preserve LTR for code, technical blocks, and inputs inside RTL blocks */
+html.iran-rrtl-active pre,
+html.iran-rrtl-active code,
+html.iran-rrtl-active kbd,
+html.iran-rrtl-active samp,
+html.iran-rrtl-active var,
+html.iran-rrtl-active pre [data-iran-rrtl-target="true"],
+html.iran-rrtl-active code [data-iran-rrtl-target="true"] {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate !important;
+}
+
+/* Transition Animations */
+@keyframes iranRrtlFade {
+  0% {
+    opacity: 0.35;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes iranRrtlSlideToRtl {
+  0% {
+    opacity: 0.45;
+    transform: translateX(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes iranRrtlSlideToLtr {
+  0% {
+    opacity: 0.45;
+    transform: translateX(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes iranRrtlBlur {
+  0% {
+    opacity: 0.4;
+    filter: blur(2.5px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+  }
+}
+
+@keyframes iranRrtlScale {
+  0% {
+    opacity: 0.5;
+    transform: scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.iran-rrtl-anim-fade {
+  animation: iranRrtlFade 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.iran-rrtl-anim-slide-rtl {
+  animation: iranRrtlSlideToRtl 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.iran-rrtl-anim-slide-ltr {
+  animation: iranRrtlSlideToLtr 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.iran-rrtl-anim-blur {
+  animation: iranRrtlBlur 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.iran-rrtl-anim-scale {
+  animation: iranRrtlScale 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}

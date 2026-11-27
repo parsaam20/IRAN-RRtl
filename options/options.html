@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تنظیمات IRAN RRtl</title>
+  <link rel="stylesheet" href="options.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="page-header">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true">ر</div>
+        <div>
+          <h1>تنظیمات IRAN RRtl</h1>
+          <p>شخصی‌سازی میانبر کیبورد، انیمیشن انتقال و رفتار افزونه</p>
+        </div>
+      </div>
+      <span id="saveToast" class="save-toast hidden">ذخیره شد</span>
+    </header>
+
+    <main class="grid">
+      <!-- Shortcut Section -->
+      <section class="card">
+        <div class="card-head">
+          <h2>میانبر کیبورد سفارشی</h2>
+          <p>برای فعال یا غیرفعال کردن سریع راست‌چین‌سازی در صفحه جاری، کلید ترکیبی دلخواه خود را ثبت کنید.</p>
+        </div>
+
+        <div class="shortcut-box">
+          <div class="shortcut-current">
+            <span class="label">میانبر فعلی:</span>
+            <kbd id="shortcutDisplay" class="kbd-large">Alt + R</kbd>
+          </div>
+
+          <div class="shortcut-actions">
+            <button type="button" id="recordBtn" class="btn btn-primary">تغییر میانبر</button>
+            <button type="button" id="resetShortcutBtn" class="btn btn-ghost">بازنشانی (Alt + R)</button>
+          </div>
+        </div>
+
+        <p id="shortcutHint" class="hint">
+          نکته: برای جلوگیری از تداخل با تایپ روزمره، از یک کلید ترکیبی مانند Ctrl، Alt یا Shift به همراه یک حرف استفاده کنید. این میانبر در هر دو حالت کیبورد فارسی و انگلیسی کار می‌کند.
+        </p>
+      </section>
+
+      <!-- Animation Section -->
+      <section class="card">
+        <div class="card-head">
+          <h2>انیمیشن تغییر وضعیت</h2>
+          <p>نوع انیمیشن هنگام جابه‌جایی بین چپ‌چین و راست‌چین را انتخاب کنید.</p>
+        </div>
+
+        <div class="anim-list" id="animList">
+          <label class="anim-item">
+            <input type="radio" name="animation" value="slide" />
+            <div class="anim-meta">
+              <span class="anim-name">لغزش نرم (Slide)</span>
+              <span class="anim-desc">حرکت افقی ملایم متن به سمت جهت جدید خواندن</span>
+            </div>
+          </label>
+
+          <label class="anim-item">
+            <input type="radio" name="animation" value="fade" />
+            <div class="anim-meta">
+              <span class="anim-name">محو و ظهور (Fade)</span>
+              <span class="anim-desc">تغییر شفافیت نرم هنگام راست‌چین شدن متن</span>
+            </div>
+          </label>
+
+          <label class="anim-item">
+            <input type="radio" name="animation" value="blur" />
+            <div class="anim-meta">
+              <span class="anim-name">تارشدگی ظریف (Blur)</span>
+              <span class="anim-desc">محو شدن کوتاه همراه با فوکوس مجدد روی متن</span>
+            </div>
+          </label>
+
+          <label class="anim-item">
+            <input type="radio" name="animation" value="scale" />
+            <div class="anim-meta">
+              <span class="anim-name">بزرگ‌نمایی (Scale)</span>
+              <span class="anim-desc">تغییر مقیاس بسیار ظریف برای حس پویایی بیشتر</span>
+            </div>
+          </label>
+
+          <label class="anim-item">
+            <input type="radio" name="animation" value="none" />
+            <div class="anim-meta">
+              <span class="anim-name">بدون انیمیشن (آنی)</span>
+              <span class="anim-desc">تغییر فوری جهت متن بدون هیچ‌گونه افکت حرکتی</span>
+            </div>
+          </label>
+        </div>
+
+        <div class="preview-wrapper">
+          <div class="preview-header">
+            <span>پیش‌نمایش زنده</span>
+            <button type="button" id="previewToggleBtn" class="btn btn-secondary">تست تغییر جهت</button>
+          </div>
+          <div class="preview-box">
+            <p id="previewText" class="preview-text" dir="ltr">
+              این یک متن نمونه برای مشاهده نحوه عملکرد راست‌چین‌سازی موضعی و انیمیشن انتخابی شما در افزونه IRAN RRtl است.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Behavior Section -->
+      <section class="card">
+        <div class="card-head">
+          <h2>حافظه وب‌سایت‌ها</h2>
+          <p>مدیریت ذخیره خودکار وضعیت راست‌چین برای دامنه‌هایی که قبلاً فعال کرده‌اید.</p>
+        </div>
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-title">ذخیره خودکار برای هر وب‌سایت</div>
+            <div class="setting-desc">در مراجعت‌های بعدی، سایت‌هایی که راست‌چین کرده‌اید به صورت خودکار راست‌چین باقی می‌مانند.</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="rememberPerSiteToggle" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="setting-footer">
+          <span id="savedSitesCount" class="hint">۰ وب‌سایت ذخیره شده است.</span>
+          <button type="button" id="clearSitesBtn" class="btn btn-ghost">پاک‌سازی لیست سایت‌ها</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>کانال یوتیوب:</span>
+      <a
+        href="https://www.youtube.com/@parsaam20"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="yt-link"
+        dir="ltr"
+      >@parsaam20</a>
+    </footer>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>
